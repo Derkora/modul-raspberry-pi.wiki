@@ -8,7 +8,7 @@ GPIO (General Purpose Input/Output) adalah pin yang bisa diprogram untuk membaca
 ### Diagram GPIO: 
 ![gpio-diagram](https://github.com/user-attachments/assets/2dec5de5-6b79-4fe2-a1a4-8c55c9bb482a)
 
-### Library GPIO pada python:
+### Library GPIO pada python di Raspberry pi:
 ```bash
 sudo apt-get install python-rpi.gpio python3-rpi.gpio
 ```
