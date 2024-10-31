@@ -6,7 +6,7 @@ Tujuan: Membiasakan peserta dengan penggunaan pin GPIO pada Raspberry Pi untuk m
 GPIO (General Purpose Input/Output) adalah pin yang bisa diprogram untuk membaca input atau mengirim output. Pemahaman pinout GPIO sangat penting untuk menghindari kesalahan koneksi.
 
 ### Diagram GPIO: 
-![gpio-diagram](https://github.com/user-attachments/assets/47e3f9b0-9b01-4007-a18e-7cfdd33901ef)
+![gpio-diagram](https://github.com/user-attachments/assets/2dec5de5-6b79-4fe2-a1a4-8c55c9bb482a)
 
 ### Library GPIO pada python:
 ```bash
@@ -21,7 +21,7 @@ LED, resistor (330Ω atau 220Ω), jumper wires, breadboard.
 
 ### Langkah Membuat Rangkaian:
 ![Blinking-LED](https://github.com/user-attachments/assets/e2ec5423-50e9-4f24-9023-c03f13fa8c1e)
-- Sambungkan anoda LED (kaki panjang) ke salah satu pin GPIO (misal GPIO 88) melalui resistor.
+- Sambungkan anoda LED (kaki panjang) ke salah satu pin GPIO (misal GPIO 8) melalui resistor.
 - Hubungkan katoda LED ke ground (GND).
 
 Kode Python `blinking_led.py` untuk Mengontrol LED:
@@ -46,6 +46,9 @@ Run dengan
 ```bash
 python blinking_led.py
 ```
+
+### Hasil 
+![led-blink](https://github.com/user-attachments/assets/f04691ef-6f91-49b4-acbd-879bf34d61c9)
 
 ## Under Construction 
 
