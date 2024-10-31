@@ -44,6 +44,7 @@ Koneksi untuk output Audio.
 Raspberry Pi OS adalah sistem operasi berbasis Debian yang disarankan untuk Raspberry Pi. Instalasi dapat dilakukan dengan software Raspberry Pi.
 
 Langkah Instalasi dapat mengikuti web ini https://www.ardutech.com/instalasi-raspbian-pada-raspberry-pi/
+atau video youtube ini https://youtu.be/sO28hFajtO8?si=KCxOITJTQVNuHd9h
 
 ## 3. Dasar Perintah Terminal
 Mengenal perintah dasar terminal akan mempermudah pengelolaan file dan konfigurasi sistem di Raspberry Pi.
@@ -59,4 +60,5 @@ Mengenal perintah dasar terminal akan mempermudah pengelolaan file dan konfigura
 ## Referensi
 - https://www.ardutech.com/mengenal-raspberry-pi/
 - https://www.ardutech.com/instalasi-raspbian-pada-raspberry-pi/
+- https://youtu.be/sO28hFajtO8?si=KCxOITJTQVNuHd9h
 - https://www.circuitbasics.com/useful-raspberry-pi-commands/
