@@ -12,7 +12,7 @@ Berikut peralatan yang perlu kita siapkan:
 - Resistor 1kΩ dan 2kΩ (untuk pembagi tegangan ECHO)
 - Aplikasi terminal (misalnya: PuTTY) atau monitor langsung
 
-## 1. Skema Koneksi
+## Skema Koneksi
 ![gpio-diagram](https://github.com/user-attachments/assets/2dec5de5-6b79-4fe2-a1a4-8c55c9bb482a)
 
 | Pin HC-SR04 | Pin Raspberry Pi      | Keterangan       |
@@ -25,7 +25,7 @@ Berikut peralatan yang perlu kita siapkan:
 > **Catatan:**  
 > Pin ECHO menghasilkan sinyal 5V, sementara GPIO Raspberry Pi hanya mendukung 3.3V. Gunakan **resistor 2kΩ dan 1kΩ** sebagai pembagi tegangan untuk menurunkan tegangan sinyal tersebut.
 
-## 2. Membuat Kode Python untuk Mengukur Jarak
+## Membuat Kode Python untuk Mengukur Jarak
 - Masuk ke terminal Raspberry Pi dan ketik perintah berikut:
 
 ```bash
@@ -106,3 +106,6 @@ Projek ini dapat dilakukan pengembangan dengan ide sebagai berikut:
 - Menyimpan data jarak ke file atau database
 - Menghubungkan data ke platform IoT seperti Blynk, Thingspeak, dsb
 - Menampilkan hasil ke LCD atau tampilan web
+
+# Referensi
+- https://pimylifeup.com/raspberry-pi-distance-sensor/
